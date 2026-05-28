@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor folders
+.idea/
+.vscode/
+
+# Local temporary files
+tmp/
+temp/

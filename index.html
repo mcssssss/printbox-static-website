@@ -1,0 +1,437 @@
+<!doctype html>
+
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="PrintBox — онлайн-друкарня для професійного цифрового друку, поліграфії та бізнес-матеріалів."
+      name="description"
+    />
+    <title>PrintBox — Замовляйте професійний друк онлайн</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon/favicon-48x48.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          aria-label="PrintBox — головна сторінка"
+          class="brand"
+          href="./index.html"
+        >
+          <span aria-hidden="true" class="brand__logo"> P </span>
+          <span class="brand__name"> PrintBox </span>
+        </a>
+        <nav aria-label="Головна навігація" class="nav" id="primaryNav">
+          <a class="nav__link" href="./products.html"> Продукція </a>
+          <a class="nav__link" href="./portfolio.html"> Портфоліо </a>
+          <a class="nav__link" href="./about.html"> Про нас </a>
+          <a class="nav__link" href="./contacts.html"> Контакти </a>
+        </nav>
+        <div class="site-header__actions">
+          <button
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Відкрити меню"
+            class="menu-toggle"
+            type="button"
+          >
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+          </button>
+          <a aria-label="Кошик" class="cart-link" href="./checkout.html">
+            <svg
+              aria-hidden="true"
+              class="cart-link__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M6 7h15l-1.5 9h-12z"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <path
+                d="M6 7l-2-4H1"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <circle cx="9" cy="20" fill="currentColor" r="1.6"></circle>
+              <circle cx="18" cy="20" fill="currentColor" r="1.6"></circle>
+            </svg>
+            <span class="cart-link__badge js-cart-count"> 0 </span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="section hero-section">
+        <div class="container hero-section__inner text-center">
+          <p class="eyebrow">Онлайн-друкарня для бізнесу</p>
+          <h1 class="heading heading--xl">
+            Замовляйте професійні послуги цифрового друку онлайн
+          </h1>
+          <p class="lead hero-section__lead">
+            Висока якість, швидка доставка та доступні ціни для вашого бізнесу.
+          </p>
+          <div class="actions actions--center hero-section__actions">
+            <a
+              class="button button--primary button--wide"
+              href="./products.html"
+            >
+              Переглянути продукцію
+              <span aria-hidden="true"> ➜ </span>
+            </a>
+            <a
+              class="button button--secondary button--wide"
+              href="./checkout.html"
+            >
+              Оформити замовлення
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section section--compact">
+        <div class="container">
+          <div class="section-head text-center">
+            <h2 class="heading heading--md">Популярні категорії</h2>
+            <p class="section-head__text">Оберіть потрібний тип продукції</p>
+          </div>
+          <div class="category-grid">
+            <a class="category-card" href="./product-business-cards.html">
+              <span class="category-card__media">
+                <img alt="Візитки" src="./assets/images/products/product-business-cards.png" />
+              </span>
+              <span class="category-card__title"> Візитки </span>
+            </a>
+            <a class="category-card" href="./product-flyers.html">
+              <span class="category-card__media">
+                <img
+                  alt="Флаєри"
+                  src="./assets/images/products/product-flyers.png"
+                />
+              </span>
+              <span class="category-card__title"> Флаєри </span>
+            </a>
+            <a class="category-card" href="./product-posters.html">
+              <span class="category-card__media">
+                <img
+                  alt="Плакати"
+                  src="./assets/images/products/product-exhibition-banner.png"
+                />
+              </span>
+              <span class="category-card__title"> Плакати </span>
+            </a>
+            <a class="category-card" href="./product-booklets.html">
+              <span class="category-card__media">
+                <img alt="Буклети" src="./assets/images/products/product-booklets.png" />
+              </span>
+              <span class="category-card__title"> Буклети </span>
+            </a>
+            <a class="category-card" href="./product-stickers.html">
+              <span class="category-card__media">
+                <img
+                  alt="Наклейки"
+                  src="./assets/images/products/product-labels.png"
+                />
+              </span>
+              <span class="category-card__title"> Наклейки </span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section head-card">
+        <div class="container">
+          <div class="section-head text-center">
+            <h2 class="heading heading--md">Як це працює?</h2>
+            <p class="section-head__text">
+              Три простих кроки до вашого замовлення
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-card__icon">
+                <img alt="" src="./assets/images/icons/icon-step-product.png" />
+              </div>
+              <p class="step-card__label">Крок 1</p>
+              <h3 class="step-card__title">Обрати продукт</h3>
+              <p class="step-card__text">
+                Виберіть потрібний тип поліграфії та налаштуйте параметри.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-card__icon">
+                <img alt="" src="./assets/images/icons/icon-step-upload.png" />
+              </div>
+              <p class="step-card__label">Крок 2</p>
+              <h3 class="step-card__title">Завантажити файл</h3>
+              <p class="step-card__text">
+                Завантажте готовий макет або створіть його разом з нами.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-card__icon">
+                <img alt="" src="./assets/images/icons/icon-step-delivery.png" />
+              </div>
+              <p class="step-card__label">Крок 3</p>
+              <h3 class="step-card__title">Отримати доставку</h3>
+              <p class="step-card__text">
+                Отримайте замовлення швидкою доставкою по всій Україні.
+              </p>
+            </article>
+          </div>
+          <div class="actions actions--center mt-24">
+            <a class="button button--primary" href="#benefits">
+              Чому обирають нас
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="benefits">
+        <div class="container">
+          <div class="section-head text-center">
+            <h2 class="heading heading--lg">Переваги PrintBox</h2>
+            <p class="section-head__text">
+              Ми пропонуємо найкращі умови для вашого бізнесу
+            </p>
+          </div>
+          <div class="benefit-grid">
+            <article class="info-card">
+              <div class="info-card__icon">
+                <img alt="" src="./assets/images/icons/icon-quality.png" />
+              </div>
+              <h3 class="info-card__title">Висока якість</h3>
+              <p class="info-card__text">
+                Ми використовуємо найкращі матеріали та технології.
+              </p>
+            </article>
+            <article class="info-card">
+              <div class="info-card__icon">
+                <img alt="" src="./assets/images/icons/icon-fast-delivery.png" />
+              </div>
+              <h3 class="info-card__title">Швидка доставка</h3>
+              <p class="info-card__text">
+                Замовлення доставляється протягом 2–3 робочих днів.
+              </p>
+            </article>
+            <article class="info-card">
+              <div class="info-card__icon">
+                <img alt="" src="./assets/images/icons/icon-safety.png" />
+              </div>
+              <h3 class="info-card__title">Безпечність</h3>
+              <p class="info-card__text">Ваші дані та файли захищені.</p>
+            </article>
+            <article class="info-card">
+              <div class="info-card__icon">
+                <img alt="" src="./assets/images/icons/icon-specialists.png" />
+              </div>
+              <h3 class="info-card__title">Досвідчені фахівці</h3>
+              <p class="info-card__text">
+                Наші фахівці мають багатий досвід у поліграфії.
+              </p>
+            </article>
+            <article class="info-card">
+              <div class="info-card__icon">
+                <img alt="" src="./assets/images/icons/icon-growth.png" />
+              </div>
+              <h3 class="info-card__title">Розвиток</h3>
+              <p class="info-card__text">
+                Ми постійно оновлюємо наші послуги та технології.
+              </p>
+            </article>
+            <article class="info-card">
+              <div class="info-card__icon">
+                <img alt="" src="./assets/images/icons/icon-warranty.png" />
+              </div>
+              <h3 class="info-card__title">Гарантія</h3>
+              <p class="info-card__text">
+                Ми надаємо гарантію на всі наші продукти.
+              </p>
+            </article>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <strong> 1000+ </strong>
+              <span> Замовлень в місяць </span>
+            </div>
+            <div class="stat-card">
+              <strong> 95% </strong>
+              <span> Задоволені клієнти </span>
+            </div>
+            <div class="stat-card">
+              <strong> 500+ </strong>
+              <span> Різних продуктів </span>
+            </div>
+            <div class="stat-card">
+              <strong> 24/7 </strong>
+              <span> Підтримка клієнтів </span>
+            </div>
+          </div>
+          <div class="split-block split-block--reversed">
+            <div class="split-block__content">
+              <h2 class="heading heading--md">
+                Все для успішного друку вашого бізнесу
+              </h2>
+              <p class="text-muted">
+                PrintBox — це не просто друкарня. Це ваш надійний партнер у
+                створенні якісних маркетингових матеріалів.
+              </p>
+              <ul class="check-list">
+                <li>Швидка доставка</li>
+                <li>Досвідчені фахівці</li>
+                <li>Різноманітні послуги</li>
+                <li>Висока якість</li>
+                <li>Гарантія на продукти</li>
+                <li>Конфіденційність даних</li>
+              </ul>
+              <a class="button button--primary" href="./about.html">
+                Дізнатися більше про нас
+              </a>
+            </div>
+            <div class="split-block__media">
+              <img
+                alt="Друкарське обладнання"
+                src="./assets/images/products/printing-machinery.png"
+              />
+            </div>
+          </div>
+          <div class="section-head text-center mt-40">
+            <h2 class="heading heading--md">Відгуки клієнтів</h2>
+            <p class="section-head__text">
+              Що кажуть наші партнери про нашу роботу
+            </p>
+          </div>
+          <div class="review-grid">
+            <article class="review-card">
+              <div aria-label="5 зірок" class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                “Замовляла у PrintBox візитки та меню вже два рази. Завжди
+                ідеальна якість!”
+              </p>
+              <h3 class="review-card__name">Олена Коваленко</h3>
+              <p class="review-card__role">Власниця кав'ярні</p>
+            </article>
+            <article class="review-card">
+              <div aria-label="5 зірок" class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                “Швидко, професійно, доступні ціни. Рекомендую всім колегам!”
+              </p>
+              <h3 class="review-card__name">Андрій Петренко</h3>
+              <p class="review-card__role">Маркетолог</p>
+            </article>
+            <article class="review-card">
+              <div aria-label="5 зірок" class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                “Чудова передача кольорів та увага до деталей. Дякую за якісну
+                роботу!”
+              </p>
+              <h3 class="review-card__name">Марія Сидоренко</h3>
+              <p class="review-card__role">Дизайнерка</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div class="container text-center">
+          <h2 class="cta-section__title">Готові почати друкувати?</h2>
+          <p class="cta-section__text">
+            Оберіть продукцію та отримайте професійну поліграфію вже через
+            кілька днів.
+          </p>
+          <a class="button button--light button--wide" href="./products.html">
+            Переглянути каталог
+            <span aria-hidden="true"> ➜ </span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand-block">
+          <a
+            aria-label="PrintBox — головна сторінка"
+            class="brand"
+            href="./index.html"
+          >
+            <span aria-hidden="true" class="brand__logo"> P </span>
+            <span class="brand__name"> PrintBox </span>
+          </a>
+          <p class="site-footer__note">
+            Професійний друк онлайн.
+            <br />
+            Швидко, якісно, доступно.
+          </p>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Навігація</h2>
+          <div class="site-footer__links">
+            <a href="./products.html"> Продукція </a>
+            <a href="./portfolio.html"> Портфоліо </a>
+            <a href="./about.html"> Про нас </a>
+            <a href="./contacts.html"> Контакти </a>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Контакти</h2>
+          <div class="footer__contacts">
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-phone.png" />
+              +380 44 123 4567
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-email.png" />
+              info@printbox.ua
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-location.png" />
+              Київ, вул. Хрещатик, 1
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Соціальні мережі</h2>
+          <div class="socials">
+            <a
+              aria-label="Instagram"
+              class="socials__link"
+              href="https://www.instagram.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-instagram.png" />
+            </a>
+            <a
+              aria-label="Facebook"
+              class="socials__link"
+              href="https://www.facebook.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-facebook.png" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        © 2026 PrintBox. Всі права захищені.
+      </div>
+    </footer>
+    <script src="./assets/js/app.js?v=5"></script>
+  </body>
+</html>

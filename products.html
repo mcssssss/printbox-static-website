@@ -1,0 +1,707 @@
+<!doctype html>
+
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Каталог поліграфічної продукції PrintBox: візитки, флаєри, плакати, буклети, упаковка та брендинг."
+      name="description"
+    />
+    <title>PrintBox — Каталог продукції</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon/favicon-48x48.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body data-page="products">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          aria-label="PrintBox — головна сторінка"
+          class="brand"
+          href="./index.html"
+        >
+          <span aria-hidden="true" class="brand__logo"> P </span>
+          <span class="brand__name"> PrintBox </span>
+        </a>
+        <nav aria-label="Головна навігація" class="nav" id="primaryNav">
+          <a class="nav__link is-active" href="./products.html"> Продукція </a>
+          <a class="nav__link" href="./portfolio.html"> Портфоліо </a>
+          <a class="nav__link" href="./about.html"> Про нас </a>
+          <a class="nav__link" href="./contacts.html"> Контакти </a>
+        </nav>
+        <div class="site-header__actions">
+          <button
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Відкрити меню"
+            class="menu-toggle"
+            type="button"
+          >
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+          </button>
+          <a aria-label="Кошик" class="cart-link" href="./checkout.html">
+            <svg
+              aria-hidden="true"
+              class="cart-link__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M6 7h15l-1.5 9h-12z"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <path
+                d="M6 7l-2-4H1"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <circle cx="9" cy="20" fill="currentColor" r="1.6"></circle>
+              <circle cx="18" cy="20" fill="currentColor" r="1.6"></circle>
+            </svg>
+            <span class="cart-link__badge js-cart-count"> 0 </span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="heading heading--lg">Каталог продукції</h1>
+          <p class="lead page-hero__lead">
+            Оберіть потрібну поліграфічну продукцію.
+          </p>
+        </div>
+      </section>
+      <section aria-label="Фільтри каталогу" class="toolbar-section">
+        <div class="container toolbar">
+          <label class="search-field">
+            <span class="visually-hidden"> Пошук продукції </span>
+            <svg
+              aria-hidden="true"
+              class="search-field__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M21 21l-4.2-4.2"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="2"
+              ></path>
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                stroke="currentColor"
+                stroke-width="2"
+              ></circle>
+            </svg>
+            <input
+              autocomplete="off"
+              class="search-field__input"
+              id="productsSearch"
+              placeholder="Пошук продукції..."
+              type="search"
+            />
+          </label>
+          <div class="filter-tabs" data-filter-tabs="products">
+            <button class="filter-tab is-active" data-value="all" type="button">
+              Всі
+            </button>
+            <button class="filter-tab" data-value="візитки" type="button">
+              Візитки
+            </button>
+            <button
+              class="filter-tab"
+              data-value="рекламні матеріали"
+              type="button"
+            >
+              Рекламні матеріали
+            </button>
+            <button class="filter-tab" data-value="брендинг" type="button">
+              Брендинг
+            </button>
+          </div>
+          <p class="toolbar__meta" id="productsCount" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="section section--catalog">
+        <div class="container">
+          <div class="product-grid" id="productsGrid">
+            <a
+              class="product-card"
+              data-category="візитки"
+              data-product-card=""
+              href="./product-business-cards.html"
+            >
+              <span class="product-card__media">
+                <img alt="Візитки" src="./assets/images/products/product-business-cards.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Візитки </strong>
+                <span class="product-card__description">
+                  Професійні візитки на якісному папері
+                </span>
+                <span class="product-card__price"> від 150 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="візитки"
+              data-product-card=""
+              href="./product-premium-business-cards.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Візитки Преміум"
+                  src="./assets/images/products/product-premium-business-cards.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Візитки Преміум </strong>
+                <span class="product-card__description">
+                  Елітні візитки з тисненням та ламінуванням
+                </span>
+                <span class="product-card__price"> від 250 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-flyers.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Флаєри"
+                  src="./assets/images/products/product-flyers.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Флаєри </strong>
+                <span class="product-card__description">
+                  Яскраві флаєри для реклами
+                </span>
+                <span class="product-card__price"> від 200 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-posters.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Плакати"
+                  src="./assets/images/products/product-exhibition-banner.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Плакати </strong>
+                <span class="product-card__description">
+                  Великоформатний друк плакатів
+                </span>
+                <span class="product-card__price"> від 500 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-booklets.html"
+            >
+              <span class="product-card__media">
+                <img alt="Буклети" src="./assets/images/products/product-booklets.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Буклети </strong>
+                <span class="product-card__description">
+                  Багатосторінкові буклети та каталоги
+                </span>
+                <span class="product-card__price"> від 400 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-stickers.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Наклейки"
+                  src="./assets/images/products/product-labels.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Наклейки </strong>
+                <span class="product-card__description">
+                  Наклейки різних форм та розмірів
+                </span>
+                <span class="product-card__price"> від 100 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-packaging.html"
+            >
+              <span class="product-card__media">
+                <img alt="Упаковка" src="./assets/images/products/product-packaging.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Упаковка </strong>
+                <span class="product-card__description">
+                  Фірмова упаковка для вашого продукту
+                </span>
+                <span class="product-card__price"> від 800 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-letterheads.html"
+            >
+              <span class="product-card__media">
+                <img alt="Бланки" src="./assets/images/products/product-letterheads.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Бланки </strong>
+                <span class="product-card__description">
+                  Фірмові бланки для документів
+                </span>
+                <span class="product-card__price"> від 180 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-folders.html"
+            >
+              <span class="product-card__media">
+                <img alt="Папки" src="./assets/images/products/product-folders.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Папки </strong>
+                <span class="product-card__description">
+                  Корпоративні папки для документів
+                </span>
+                <span class="product-card__price"> від 350 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-calendars.html"
+            >
+              <span class="product-card__media">
+                <img alt="Календарі" src="./assets/images/products/product-calendars.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Календарі </strong>
+                <span class="product-card__description">
+                  Настільні та настінні календарі
+                </span>
+                <span class="product-card__price"> від 450 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-notebooks.html"
+            >
+              <span class="product-card__media">
+                <img alt="Блокноти" src="./assets/images/products/product-notebooks.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Блокноти </strong>
+                <span class="product-card__description">
+                  Брендовані блокноти та щоденники
+                </span>
+                <span class="product-card__price"> від 280 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-labels.html"
+            >
+              <span class="product-card__media">
+                <img alt="Етикетки" src="./assets/images/products/product-tags.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Етикетки </strong>
+                <span class="product-card__description">
+                  Етикетки для продуктів та товарів
+                </span>
+                <span class="product-card__price"> від 90 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-eco-bags.html"
+            >
+              <span class="product-card__media">
+                <img alt="Еко-сумки" src="./assets/images/products/product-eco-bags.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Еко-сумки </strong>
+                <span class="product-card__description">
+                  Брендовані сумки для мерчу
+                </span>
+                <span class="product-card__price"> від 220 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-presentation-folders.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Презентаційні папки"
+                  src="./assets/images/products/product-presentation-folders.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title">
+                  Презентаційні папки
+                </strong>
+                <span class="product-card__description">
+                  Папки для презентацій та пропозицій
+                </span>
+                <span class="product-card__price"> від 380 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-canvas-print.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Друк на полотні"
+                  src="./assets/images/products/product-canvas-print.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Друк на полотні </strong>
+                <span class="product-card__description">
+                  Художні зображення на canvas
+                </span>
+                <span class="product-card__price"> від 550 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-tshirts.html"
+            >
+              <span class="product-card__media">
+                <img alt="Футболки" src="./assets/images/products/product-tshirts.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Футболки </strong>
+                <span class="product-card__description">
+                  Друк на футболках та одязі
+                </span>
+                <span class="product-card__price"> від 320 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="брендинг"
+              data-product-card=""
+              href="./product-vinyl-stickers.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Вінілові стікери"
+                  src="./assets/images/products/product-vinyl-stickers.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Вінілові стікери </strong>
+                <span class="product-card__description">
+                  Водостійкі вінілові стікери
+                </span>
+                <span class="product-card__price"> від 110 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-menus.html"
+            >
+              <span class="product-card__media">
+                <img alt="Меню" src="./assets/images/products/product-menus.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Меню </strong>
+                <span class="product-card__description">
+                  Меню для ресторанів та кафе
+                </span>
+                <span class="product-card__price"> від 300 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-banners.html"
+            >
+              <span class="product-card__media">
+                <img alt="Банери" src="./assets/images/products/product-banners.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Банери </strong>
+                <span class="product-card__description">
+                  Рекламні банери для виставок
+                </span>
+                <span class="product-card__price"> від 600 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-books.html"
+            >
+              <span class="product-card__media">
+                <img alt="Книги" src="./assets/images/products/product-books.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Книги </strong>
+                <span class="product-card__description">
+                  Друк книг та журналів
+                </span>
+                <span class="product-card__price"> від 900 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-roll-up-stands.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Roll-up стенди"
+                  src="./assets/images/products/product-roll-up-stands.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Roll-up стенди </strong>
+                <span class="product-card__description">
+                  Мобільні стенди для виставок
+                </span>
+                <span class="product-card__price"> від 750 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="рекламні матеріали"
+              data-product-card=""
+              href="./product-catalogs.html"
+            >
+              <span class="product-card__media">
+                <img alt="Каталоги" src="./assets/images/products/product-catalogs.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Каталоги </strong>
+                <span class="product-card__description">
+                  Продуктові каталоги та журнали
+                </span>
+                <span class="product-card__price"> від 700 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="візитки"
+              data-product-card=""
+              href="./product-certificates.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Сертифікати"
+                  src="./assets/images/products/product-certificates.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Сертифікати </strong>
+                <span class="product-card__description">
+                  Подарункові сертифікати та дипломи
+                </span>
+                <span class="product-card__price"> від 120 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="візитки"
+              data-product-card=""
+              href="./product-invitations.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Запрошення"
+                  src="./assets/images/products/product-invitations.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Запрошення </strong>
+                <span class="product-card__description">
+                  Запрошення на весілля та події
+                </span>
+                <span class="product-card__price"> від 140 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="візитки"
+              data-product-card=""
+              href="./product-postcards.html"
+            >
+              <span class="product-card__media">
+                <img alt="Листівки" src="./assets/images/products/product-postcards.png" />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Листівки </strong>
+                <span class="product-card__description">
+                  Поштові та подарункові листівки
+                </span>
+                <span class="product-card__price"> від 80 грн </span>
+              </span>
+            </a>
+            <a
+              class="product-card"
+              data-category="візитки"
+              data-product-card=""
+              href="./product-greeting-cards.html"
+            >
+              <span class="product-card__media">
+                <img
+                  alt="Вітальні листівки"
+                  src="./assets/images/products/product-greeting-cards.png"
+                />
+              </span>
+              <span class="product-card__body">
+                <strong class="product-card__title"> Вітальні листівки </strong>
+                <span class="product-card__description">
+                  Святкові вітальні листівки
+                </span>
+                <span class="product-card__price"> від 95 грн </span>
+              </span>
+            </a>
+          </div>
+          <p class="empty-state" hidden="" id="productsEmpty">
+            Нічого не знайдено. Спробуйте змінити пошук або категорію.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand-block">
+          <a
+            aria-label="PrintBox — головна сторінка"
+            class="brand"
+            href="./index.html"
+          >
+            <span aria-hidden="true" class="brand__logo"> P </span>
+            <span class="brand__name"> PrintBox </span>
+          </a>
+          <p class="site-footer__note">
+            Професійний друк онлайн.
+            <br />
+            Швидко, якісно, доступно.
+          </p>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Навігація</h2>
+          <div class="site-footer__links">
+            <a href="./products.html"> Продукція </a>
+            <a href="./portfolio.html"> Портфоліо </a>
+            <a href="./about.html"> Про нас </a>
+            <a href="./contacts.html"> Контакти </a>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Контакти</h2>
+          <div class="footer__contacts">
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-phone.png" />
+              +380 44 123 4567
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-email.png" />
+              info@printbox.ua
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-location.png" />
+              Київ, вул. Хрещатик, 1
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Соціальні мережі</h2>
+          <div class="socials">
+            <a
+              aria-label="Instagram"
+              class="socials__link"
+              href="https://www.instagram.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-instagram.png" />
+            </a>
+            <a
+              aria-label="Facebook"
+              class="socials__link"
+              href="https://www.facebook.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-facebook.png" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        © 2026 PrintBox. Всі права захищені.
+      </div>
+    </footer>
+    <script src="./assets/js/app.js?v=5"></script>
+  </body>
+</html>

@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Портфоліо PrintBox з прикладами поліграфічних робіт для бізнесу."
+      name="description"
+    />
+    <title>PrintBox — Портфоліо</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon/favicon-48x48.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body data-page="portfolio">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          aria-label="PrintBox — головна сторінка"
+          class="brand"
+          href="./index.html"
+        >
+          <span aria-hidden="true" class="brand__logo"> P </span>
+          <span class="brand__name"> PrintBox </span>
+        </a>
+        <nav aria-label="Головна навігація" class="nav" id="primaryNav">
+          <a class="nav__link" href="./products.html"> Продукція </a>
+          <a class="nav__link is-active" href="./portfolio.html"> Портфоліо </a>
+          <a class="nav__link" href="./about.html"> Про нас </a>
+          <a class="nav__link" href="./contacts.html"> Контакти </a>
+        </nav>
+        <div class="site-header__actions">
+          <button
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Відкрити меню"
+            class="menu-toggle"
+            type="button"
+          >
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+          </button>
+          <a aria-label="Кошик" class="cart-link" href="./checkout.html">
+            <svg
+              aria-hidden="true"
+              class="cart-link__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M6 7h15l-1.5 9h-12z"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <path
+                d="M6 7l-2-4H1"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <circle cx="9" cy="20" fill="currentColor" r="1.6"></circle>
+              <circle cx="18" cy="20" fill="currentColor" r="1.6"></circle>
+            </svg>
+            <span class="cart-link__badge js-cart-count"> 0 </span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="heading heading--lg">Портфоліо</h1>
+          <p class="lead page-hero__lead">
+            Приклади наших робіт для різних клієнтів.
+          </p>
+        </div>
+      </section>
+      <section class="section section--compact">
+        <div class="container">
+          <div
+            class="filter-tabs filter-tabs--left"
+            data-filter-tabs="portfolio"
+          >
+            <button class="filter-tab is-active" data-value="all" type="button">
+              Всі
+            </button>
+            <button class="filter-tab" data-value="візитки" type="button">
+              Візитки
+            </button>
+            <button class="filter-tab" data-value="плакати" type="button">
+              Плакати
+            </button>
+            <button class="filter-tab" data-value="флаєри" type="button">
+              Флаєри
+            </button>
+            <button class="filter-tab" data-value="буклети" type="button">
+              Буклети
+            </button>
+            <button class="filter-tab" data-value="упаковка" type="button">
+              Упаковка
+            </button>
+            <button class="filter-tab" data-value="наклейки" type="button">
+              Наклейки
+            </button>
+            <button class="filter-tab" data-value="календарі" type="button">
+              Календарі
+            </button>
+          </div>
+          <div class="portfolio-grid" id="portfolioGrid">
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Корпоративні візитки"
+                src="./assets/images/portfolio/portfolio-corporate-business-cards.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="плакати"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Рекламні плакати"
+                src="./assets/images/portfolio/portfolio-advertising-posters.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="флаєри"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Промо флаєри"
+                src="./assets/images/portfolio/portfolio-promo-flyers.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="буклети"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Презентаційні буклети"
+                src="./assets/images/portfolio/portfolio-presentation-booklets.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="упаковка"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Фірмова упаковка"
+                src="./assets/images/portfolio/portfolio-branded-packaging.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="наклейки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Брендові наклейки"
+                src="./assets/images/portfolio/portfolio-branded-stickers.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="календарі"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Настінний календар"
+                src="./assets/images/portfolio/portfolio-wall-calendar.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Брендбук компанії"
+                src="./assets/images/portfolio/portfolio-company-brandbook.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Корпоративні матеріали"
+                src="./assets/images/portfolio/portfolio-corporate-materials.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="упаковка"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Luxury упаковка"
+                src="./assets/images/portfolio/portfolio-luxury-packaging.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Фірмові бланки"
+                src="./assets/images/portfolio/portfolio-branded-letterheads.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="флаєри"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Запрошення на івент"
+                src="./assets/images/portfolio/portfolio-event-invitations.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Креативні візитки"
+                src="./assets/images/portfolio/portfolio-creative-business-cards.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="плакати"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Сучасні плакати"
+                src="./assets/images/portfolio/portfolio-modern-posters.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="флаєри"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Промо-матеріали"
+                src="./assets/images/products/product-flyers.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="буклети"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Преміум буклет"
+                src="./assets/images/portfolio/portfolio-premium-booklet.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Фірмовий стиль"
+                src="./assets/images/portfolio/portfolio-brand-identity.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="упаковка"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Креативна упаковка"
+                src="./assets/images/portfolio/portfolio-creative-packaging.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="флаєри"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Весільні запрошення"
+                src="./assets/images/portfolio/portfolio-wedding-invitations.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="наклейки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Брендинг кав'ярні"
+                src="./assets/images/portfolio/portfolio-cafe-branding.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="буклети"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Річний звіт"
+                src="./assets/images/portfolio/portfolio-annual-report.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="наклейки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Продуктові етикетки"
+                src="./assets/images/products/product-labels.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="календарі"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Креативний календар"
+                src="./assets/images/portfolio/portfolio-creative-calendar.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="візитки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Подарунковий сертифікат"
+                src="./assets/images/portfolio/portfolio-gift-certificate.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="плакати"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Банер для виставки"
+                src="./assets/images/products/product-exhibition-banner.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="наклейки"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Принт для футболок"
+                src="./assets/images/portfolio/portfolio-tshirt-print.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="буклети"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Брендові блокноти"
+                src="./assets/images/portfolio/portfolio-branded-notebooks.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="флаєри"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Святкові листівки"
+                src="./assets/images/portfolio/portfolio-holiday-cards.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="календарі"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Настільний планер"
+                src="./assets/images/products/product-desk-planner.png"
+              />
+            </article>
+            <article
+              class="portfolio-card"
+              data-category="буклети"
+              data-portfolio-card=""
+            >
+              <img
+                alt="Обкладинка книги"
+                src="./assets/images/portfolio/portfolio-book-cover.png"
+              />
+            </article>
+          </div>
+          <p class="empty-state" hidden="" id="portfolioEmpty">
+            У цій категорії поки немає робіт.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand-block">
+          <a
+            aria-label="PrintBox — головна сторінка"
+            class="brand"
+            href="./index.html"
+          >
+            <span aria-hidden="true" class="brand__logo"> P </span>
+            <span class="brand__name"> PrintBox </span>
+          </a>
+          <p class="site-footer__note">
+            Професійний друк онлайн.
+            <br />
+            Швидко, якісно, доступно.
+          </p>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Навігація</h2>
+          <div class="site-footer__links">
+            <a href="./products.html"> Продукція </a>
+            <a href="./portfolio.html"> Портфоліо </a>
+            <a href="./about.html"> Про нас </a>
+            <a href="./contacts.html"> Контакти </a>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Контакти</h2>
+          <div class="footer__contacts">
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-phone.png" />
+              +380 44 123 4567
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-email.png" />
+              info@printbox.ua
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-location.png" />
+              Київ, вул. Хрещатик, 1
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Соціальні мережі</h2>
+          <div class="socials">
+            <a
+              aria-label="Instagram"
+              class="socials__link"
+              href="https://www.instagram.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-instagram.png" />
+            </a>
+            <a
+              aria-label="Facebook"
+              class="socials__link"
+              href="https://www.facebook.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-facebook.png" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        © 2026 PrintBox. Всі права захищені.
+      </div>
+    </footer>
+    <script src="./assets/js/app.js?v=5"></script>
+  </body>
+</html>

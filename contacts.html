@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Контакти PrintBox: адреса, телефон, email, графік роботи та форма зв’язку."
+      name="description"
+    />
+    <title>PrintBox — Контакти</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon/favicon-48x48.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body data-page="contacts">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          aria-label="PrintBox — головна сторінка"
+          class="brand"
+          href="./index.html"
+        >
+          <span aria-hidden="true" class="brand__logo"> P </span>
+          <span class="brand__name"> PrintBox </span>
+        </a>
+        <nav aria-label="Головна навігація" class="nav" id="primaryNav">
+          <a class="nav__link" href="./products.html"> Продукція </a>
+          <a class="nav__link" href="./portfolio.html"> Портфоліо </a>
+          <a class="nav__link" href="./about.html"> Про нас </a>
+          <a class="nav__link is-active" href="./contacts.html"> Контакти </a>
+        </nav>
+        <div class="site-header__actions">
+          <button
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Відкрити меню"
+            class="menu-toggle"
+            type="button"
+          >
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+          </button>
+          <a aria-label="Кошик" class="cart-link" href="./checkout.html">
+            <svg
+              aria-hidden="true"
+              class="cart-link__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M6 7h15l-1.5 9h-12z"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <path
+                d="M6 7l-2-4H1"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <circle cx="9" cy="20" fill="currentColor" r="1.6"></circle>
+              <circle cx="18" cy="20" fill="currentColor" r="1.6"></circle>
+            </svg>
+            <span class="cart-link__badge js-cart-count"> 0 </span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="heading heading--lg">Контакти</h1>
+          <p class="lead page-hero__lead">
+            Зв'яжіться з нами будь-яким зручним способом.
+          </p>
+        </div>
+      </section>
+      <section class="section section--compact">
+        <div class="container contact-layout">
+          <form
+            action="#"
+            class="panel contact-form"
+            id="contactForm"
+            method="post"
+            novalidate=""
+          >
+            <h2 class="panel__title">Написати нам</h2>
+            <label class="field" for="contactName">
+              <span class="field__label"> Ім'я </span>
+              <input
+                autocomplete="name"
+                class="field__control"
+                data-required-message="Введіть ваше ім'я"
+                id="contactName"
+                name="name"
+                placeholder="Ваше ім'я"
+                required=""
+                type="text"
+              />
+              <span class="field__error" id="contactNameError"> </span>
+            </label>
+            <label class="field" for="contactEmail">
+              <span class="field__label"> Email </span>
+              <input
+                autocomplete="email"
+                class="field__control"
+                data-invalid-message="Введіть коректний email"
+                data-required-message="Введіть email"
+                id="contactEmail"
+                name="email"
+                placeholder="example@mail.com"
+                required=""
+                type="email"
+              />
+              <span class="field__error" id="contactEmailError"> </span>
+            </label>
+            <label class="field" for="contactPhone">
+              <span class="field__label"> Телефон </span>
+              <input
+                autocomplete="tel"
+                class="field__control"
+                data-required-message="Введіть номер телефону"
+                id="contactPhone"
+                inputmode="tel"
+                name="phone"
+                placeholder="+380 XX XXX XX XX"
+                required=""
+                type="tel"
+              />
+              <span class="field__error" id="contactPhoneError"> </span>
+            </label>
+            <label class="field" for="contactMessage">
+              <span class="field__label"> Повідомлення </span>
+              <textarea
+                class="field__control field__control--textarea"
+                data-required-message="Напишіть повідомлення"
+                id="contactMessage"
+                name="message"
+                placeholder="Ваше повідомлення..."
+                required=""
+              ></textarea>
+              <span class="field__error" id="contactMessageError"> </span>
+            </label>
+            <p class="form-alert" hidden="" id="contactFormAlert">
+              Заповніть виділені поля, щоб відправити повідомлення.
+            </p>
+            <button
+              class="button button--primary button--full button--tall"
+              type="submit"
+            >
+              <img
+                alt=""
+                class="button__icon"
+                src="./assets/images/icons/icon-email-light.png"
+              />
+              Відправити повідомлення
+            </button>
+          </form>
+          <aside class="panel contact-info">
+            <h2 class="panel__title">Контактна інформація</h2>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <img alt="" src="./assets/images/icons/icon-location.png" />
+              </div>
+              <div>
+                <h3 class="contact-item__title">Адреса</h3>
+                <p class="contact-item__text">
+                  вул. Хрещатик, 1
+                  <br />
+                  Київ, 01001
+                  <br />
+                  Україна
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <img alt="" src="./assets/images/icons/icon-phone.png" />
+              </div>
+              <div>
+                <h3 class="contact-item__title">Телефон</h3>
+                <p class="contact-item__text">
+                  +380 44 123 4567
+                  <br />
+                  +380 63 123 4567
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <img alt="" src="./assets/images/icons/icon-email.png" />
+              </div>
+              <div>
+                <h3 class="contact-item__title">Email</h3>
+                <p class="contact-item__text">
+                  info@printbox.ua
+                  <br />
+                  support@printbox.ua
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <img alt="" src="./assets/images/icons/icon-clock.png" />
+              </div>
+              <div>
+                <h3 class="contact-item__title">Графік роботи</h3>
+                <p class="contact-item__text">
+                  Понеділок — П'ятниця: 9:00 — 18:00
+                  <br />
+                  Субота: 10:00 — 15:00
+                  <br />
+                  Неділя: вихідний
+                </p>
+              </div>
+            </div>
+            <div class="map-box">
+              <iframe
+                allowfullscreen=""
+                class="map-box__iframe"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3670.4113551876567!2d30.525123610185613!3d50.451334578173174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce51c2f6031f%3A0x388cedce1bad34c3!2z0LLRg9C70LjRhtGPINCl0YDQtdGJ0LDRgtC40LosIDEsINCa0LjRl9CyLCAwMjAwMA!5e1!3m2!1suk!2sua!4v1775546168946!5m2!1suk!2sua"
+              >
+              </iframe>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section class="question-strip">
+        <div class="container text-center">
+          <h2 class="question-strip__title">Є питання?</h2>
+          <p class="question-strip__text">
+            Наша команда завжди готова допомогти вам з вибором продукції та
+            відповісти на всі ваші запитання.
+          </p>
+          <a class="button button--primary" href="tel:+380441234567">
+            <img
+              alt=""
+              class="button__icon"
+              src="./assets/images/icons/icon-phone-light.png"
+            />
+            Зателефонувати зараз
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand-block">
+          <a
+            aria-label="PrintBox — головна сторінка"
+            class="brand"
+            href="./index.html"
+          >
+            <span aria-hidden="true" class="brand__logo"> P </span>
+            <span class="brand__name"> PrintBox </span>
+          </a>
+          <p class="site-footer__note">
+            Професійний друк онлайн.
+            <br />
+            Швидко, якісно, доступно.
+          </p>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Навігація</h2>
+          <div class="site-footer__links">
+            <a href="./products.html"> Продукція </a>
+            <a href="./portfolio.html"> Портфоліо </a>
+            <a href="./about.html"> Про нас </a>
+            <a href="./contacts.html"> Контакти </a>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Контакти</h2>
+          <div class="footer__contacts">
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-phone.png" />
+              +380 44 123 4567
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-email.png" />
+              info@printbox.ua
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-location.png" />
+              Київ, вул. Хрещатик, 1
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Соціальні мережі</h2>
+          <div class="socials">
+            <a
+              aria-label="Instagram"
+              class="socials__link"
+              href="https://www.instagram.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-instagram.png" />
+            </a>
+            <a
+              aria-label="Facebook"
+              class="socials__link"
+              href="https://www.facebook.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-facebook.png" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        © 2026 PrintBox. Всі права захищені.
+      </div>
+    </footer>
+    <script src="./assets/js/app.js?v=5"></script>
+  </body>
+</html>

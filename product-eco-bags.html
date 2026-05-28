@@ -1,0 +1,258 @@
+<!doctype html>
+
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Налаштування та замовлення: Еко-сумки у PrintBox."
+      name="description"
+    />
+    <title>PrintBox — Еко-сумки</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon/favicon-48x48.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body data-page="product">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          aria-label="PrintBox — головна сторінка"
+          class="brand"
+          href="./index.html"
+        >
+          <span aria-hidden="true" class="brand__logo"> P </span>
+          <span class="brand__name"> PrintBox </span>
+        </a>
+        <nav aria-label="Головна навігація" class="nav" id="primaryNav">
+          <a class="nav__link is-active" href="./products.html"> Продукція </a>
+          <a class="nav__link" href="./portfolio.html"> Портфоліо </a>
+          <a class="nav__link" href="./about.html"> Про нас </a>
+          <a class="nav__link" href="./contacts.html"> Контакти </a>
+        </nav>
+        <div class="site-header__actions">
+          <button
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Відкрити меню"
+            class="menu-toggle"
+            type="button"
+          >
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+          </button>
+          <a aria-label="Кошик" class="cart-link" href="./checkout.html">
+            <svg
+              aria-hidden="true"
+              class="cart-link__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M6 7h15l-1.5 9h-12z"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <path
+                d="M6 7l-2-4H1"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <circle cx="9" cy="20" fill="currentColor" r="1.6"></circle>
+              <circle cx="18" cy="20" fill="currentColor" r="1.6"></circle>
+            </svg>
+            <span class="cart-link__badge js-cart-count"> 0 </span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="section product-section">
+        <div
+          class="container product-layout"
+          data-base-price="220"
+          data-product-name="Еко-сумки"
+          id="productConfigurator"
+        >
+          <div class="product-layout__media">
+            <img alt="Еко-сумки" src="./assets/images/products/product-eco-bags.png" />
+          </div>
+          <div class="product-layout__content">
+            <p class="eyebrow">Налаштування продукту</p>
+            <h1 class="heading heading--lg">Еко-сумки</h1>
+            <p class="lead">Брендовані сумки для мерчу.</p>
+            <div class="configurator">
+              <fieldset class="option-group" data-option-group="size">
+                <legend class="option-group__title">Розмір</legend>
+                <div class="option-group__grid">
+                  <button class="option is-active" data-price="0" type="button">
+                    Стандарт (90×50 мм)
+                  </button>
+                  <button class="option" data-price="10" type="button">
+                    Євро (85×55 мм)
+                  </button>
+                  <button class="option" data-price="20" type="button">
+                    Індивідуальний
+                  </button>
+                </div>
+              </fieldset>
+              <fieldset class="option-group" data-option-group="paper">
+                <legend class="option-group__title">Папір</legend>
+                <div class="option-group__grid">
+                  <button class="option is-active" data-price="0" type="button">
+                    Стандартний (300 г/м²)
+                  </button>
+                  <button class="option" data-price="40" type="button">
+                    Преміум (350 г/м²)
+                  </button>
+                  <button class="option" data-price="80" type="button">
+                    Люкс (400 г/м²)
+                  </button>
+                </div>
+              </fieldset>
+              <fieldset class="option-group" data-option-group="quantity">
+                <legend class="option-group__title">Кількість</legend>
+                <div class="option-group__grid option-group__grid--two">
+                  <button class="option is-active" data-price="0" type="button">
+                    100 шт
+                  </button>
+                  <button class="option" data-price="60" type="button">
+                    250 шт
+                  </button>
+                  <button class="option" data-price="120" type="button">
+                    500 шт
+                  </button>
+                  <button class="option" data-price="200" type="button">
+                    1000 шт
+                  </button>
+                </div>
+              </fieldset>
+              <fieldset class="option-group" data-option-group="lamination">
+                <legend class="option-group__title">Ламінування</legend>
+                <div class="option-group__grid">
+                  <button class="option is-active" data-price="0" type="button">
+                    Без ламінування
+                  </button>
+                  <button class="option" data-price="30" type="button">
+                    Матове
+                  </button>
+                  <button class="option" data-price="30" type="button">
+                    Глянцеве
+                  </button>
+                </div>
+              </fieldset>
+              <div class="option-group">
+                <p class="option-group__title">Макет</p>
+                <input class="visually-hidden" id="layoutFile" type="file" />
+                <button class="upload-button" id="uploadButton" type="button">
+                  ⤴
+                  <span> Завантажити макет </span>
+                </button>
+              </div>
+              <div class="price-row">
+                <span class="price-row__label"> Приблизна ціна: </span>
+                <strong class="price-row__value">
+                  <span id="productPrice">220</span>
+                  грн
+                </strong>
+              </div>
+              <button
+                class="button button--primary button--full button--tall"
+                id="addToCart"
+                type="button"
+              >
+                🛒 Додати в кошик
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand-block">
+          <a
+            aria-label="PrintBox — головна сторінка"
+            class="brand"
+            href="./index.html"
+          >
+            <span aria-hidden="true" class="brand__logo"> P </span>
+            <span class="brand__name"> PrintBox </span>
+          </a>
+          <p class="site-footer__note">
+            Професійний друк онлайн.
+            <br />
+            Швидко, якісно, доступно.
+          </p>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Навігація</h2>
+          <div class="site-footer__links">
+            <a href="./products.html"> Продукція </a>
+            <a href="./portfolio.html"> Портфоліо </a>
+            <a href="./about.html"> Про нас </a>
+            <a href="./contacts.html"> Контакти </a>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Контакти</h2>
+          <div class="footer__contacts">
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-phone.png" />
+              +380 44 123 4567
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-email.png" />
+              info@printbox.ua
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-location.png" />
+              Київ, вул. Хрещатик, 1
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Соціальні мережі</h2>
+          <div class="socials">
+            <a
+              aria-label="Instagram"
+              class="socials__link"
+              href="https://www.instagram.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-instagram.png" />
+            </a>
+            <a
+              aria-label="Facebook"
+              class="socials__link"
+              href="https://www.facebook.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-facebook.png" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        © 2026 PrintBox. Всі права захищені.
+      </div>
+    </footer>
+    <script src="./assets/js/app.js?v=5"></script>
+  </body>
+</html>

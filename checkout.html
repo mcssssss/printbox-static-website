@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Оформлення замовлення PrintBox: кошик, контактні дані та доставка."
+      name="description"
+    />
+    <title>PrintBox — Оформлення замовлення</title>
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon/favicon-48x48.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body data-page="checkout">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          aria-label="PrintBox — головна сторінка"
+          class="brand"
+          href="./index.html"
+        >
+          <span aria-hidden="true" class="brand__logo"> P </span>
+          <span class="brand__name"> PrintBox </span>
+        </a>
+        <nav aria-label="Головна навігація" class="nav" id="primaryNav">
+          <a class="nav__link" href="./products.html"> Продукція </a>
+          <a class="nav__link" href="./portfolio.html"> Портфоліо </a>
+          <a class="nav__link" href="./about.html"> Про нас </a>
+          <a class="nav__link" href="./contacts.html"> Контакти </a>
+        </nav>
+        <div class="site-header__actions">
+          <button
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Відкрити меню"
+            class="menu-toggle"
+            type="button"
+          >
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+            <span aria-hidden="true" class="menu-toggle__line"> </span>
+          </button>
+          <a aria-label="Кошик" class="cart-link" href="./checkout.html">
+            <svg
+              aria-hidden="true"
+              class="cart-link__icon"
+              fill="none"
+              height="18"
+              viewBox="0 0 24 24"
+              width="18"
+            >
+              <path
+                d="M6 7h15l-1.5 9h-12z"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <path
+                d="M6 7l-2-4H1"
+                stroke="currentColor"
+                stroke-width="2"
+              ></path>
+              <circle cx="9" cy="20" fill="currentColor" r="1.6"></circle>
+              <circle cx="18" cy="20" fill="currentColor" r="1.6"></circle>
+            </svg>
+            <span class="cart-link__badge js-cart-count"> 0 </span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="heading heading--lg">Оформлення замовлення</h1>
+          <p class="lead page-hero__lead">
+            Перевірте товари в кошику та заповніть контактні дані.
+          </p>
+        </div>
+      </section>
+      <section class="section section--compact">
+        <form
+          action="#"
+          class="container checkout-layout"
+          id="checkoutForm"
+          method="post"
+          novalidate=""
+        >
+          <div class="checkout-layout__forms">
+            <div class="panel checkout-form">
+              <h2 class="panel__title">Контактна інформація</h2>
+              <label class="field" for="customerName">
+                <span class="field__label"> Ім'я та прізвище </span>
+                <input
+                  autocomplete="name"
+                  class="field__control"
+                  data-required-message="Введіть ім'я та прізвище"
+                  id="customerName"
+                  name="name"
+                  placeholder="Введіть ваше ім'я"
+                  required=""
+                  type="text"
+                />
+                <span class="field__error" id="customerNameError"> </span>
+              </label>
+              <label class="field" for="customerPhone">
+                <span class="field__label"> Телефон </span>
+                <input
+                  autocomplete="tel"
+                  class="field__control"
+                  data-required-message="Введіть номер телефону"
+                  id="customerPhone"
+                  inputmode="tel"
+                  name="phone"
+                  placeholder="+380 XX XXX XX XX"
+                  required=""
+                  type="tel"
+                />
+                <span class="field__error" id="customerPhoneError"> </span>
+              </label>
+              <label class="field field--last" for="customerEmail">
+                <span class="field__label"> Email </span>
+                <input
+                  autocomplete="email"
+                  class="field__control"
+                  data-invalid-message="Введіть коректний email"
+                  data-required-message="Введіть email"
+                  id="customerEmail"
+                  name="email"
+                  placeholder="example@mail.com"
+                  required=""
+                  type="email"
+                />
+                <span class="field__error" id="customerEmailError"> </span>
+              </label>
+            </div>
+            <div class="panel checkout-form">
+              <h2 class="panel__title">Адреса доставки</h2>
+              <label class="field" for="deliveryCity">
+                <span class="field__label"> Місто </span>
+                <input
+                  autocomplete="address-level2"
+                  class="field__control"
+                  data-required-message="Введіть місто доставки"
+                  id="deliveryCity"
+                  name="city"
+                  placeholder="Наприклад: Київ"
+                  required=""
+                  type="text"
+                />
+                <span class="field__error" id="deliveryCityError"> </span>
+              </label>
+              <label class="field" for="deliveryAddress">
+                <span class="field__label"> Адреса </span>
+                <input
+                  autocomplete="street-address"
+                  class="field__control"
+                  data-required-message="Введіть адресу доставки"
+                  id="deliveryAddress"
+                  name="address"
+                  placeholder="Вулиця, будинок, квартира"
+                  required=""
+                  type="text"
+                />
+                <span class="field__error" id="deliveryAddressError"> </span>
+              </label>
+              <label class="field field--last" for="deliveryZip">
+                <span class="field__label"> Поштовий індекс </span>
+                <input
+                  autocomplete="postal-code"
+                  class="field__control"
+                  data-required-message="Введіть поштовий індекс"
+                  id="deliveryZip"
+                  inputmode="numeric"
+                  name="zip"
+                  placeholder="Наприклад: 01001"
+                  required=""
+                  type="text"
+                />
+                <span class="field__error" id="deliveryZipError"> </span>
+              </label>
+            </div>
+            <p class="form-alert" hidden="" id="checkoutFormAlert">
+              Заповніть виділені поля, щоб підтвердити замовлення.
+            </p>
+            <button
+              class="button button--primary button--full button--tall"
+              id="confirmOrder"
+              type="submit"
+            >
+              💳 Підтвердити замовлення
+            </button>
+          </div>
+          <aside class="panel order-summary">
+            <div class="order-summary__head">
+              <h2 class="panel__title panel__title--compact">
+                Підсумок замовлення
+              </h2>
+              <button class="link-button" id="clearCartButton" type="button">
+                Очистити кошик
+              </button>
+            </div>
+            <div class="order-summary__items" id="checkoutItems"></div>
+            <div class="divider"></div>
+            <div class="summary-row">
+              <span> Вартість продукції </span>
+              <strong id="checkoutSubtotal"> 0 грн </strong>
+            </div>
+            <div class="summary-row">
+              <span> Доставка </span>
+              <strong id="checkoutDelivery"> 0 грн </strong>
+            </div>
+            <div class="divider"></div>
+            <div class="summary-total">
+              <span> До сплати </span>
+              <strong id="checkoutTotal"> 0 грн </strong>
+            </div>
+            <div class="delivery-note" id="checkoutDeliveryNote">
+              <span aria-hidden="true"> ✅ </span>
+              <p>
+                <strong> Безкоштовна доставка від 1000 грн </strong>
+                <br />
+                <span> Додайте товари до кошика </span>
+              </p>
+            </div>
+          </aside>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand-block">
+          <a
+            aria-label="PrintBox — головна сторінка"
+            class="brand"
+            href="./index.html"
+          >
+            <span aria-hidden="true" class="brand__logo"> P </span>
+            <span class="brand__name"> PrintBox </span>
+          </a>
+          <p class="site-footer__note">
+            Професійний друк онлайн.
+            <br />
+            Швидко, якісно, доступно.
+          </p>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Навігація</h2>
+          <div class="site-footer__links">
+            <a href="./products.html"> Продукція </a>
+            <a href="./portfolio.html"> Портфоліо </a>
+            <a href="./about.html"> Про нас </a>
+            <a href="./contacts.html"> Контакти </a>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Контакти</h2>
+          <div class="footer__contacts">
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-phone.png" />
+              +380 44 123 4567
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-email.png" />
+              info@printbox.ua
+            </div>
+            <div class="footer__contact">
+              <img alt="" src="./assets/images/icons/icon-location.png" />
+              Київ, вул. Хрещатик, 1
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__title">Соціальні мережі</h2>
+          <div class="socials">
+            <a
+              aria-label="Instagram"
+              class="socials__link"
+              href="https://www.instagram.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-instagram.png" />
+            </a>
+            <a
+              aria-label="Facebook"
+              class="socials__link"
+              href="https://www.facebook.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <img alt="" src="./assets/images/icons/social-facebook.png" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        © 2026 PrintBox. Всі права захищені.
+      </div>
+    </footer>
+    <script src="./assets/js/app.js?v=5"></script>
+  </body>
+</html>
